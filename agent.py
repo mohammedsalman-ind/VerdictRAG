@@ -35,3 +35,5 @@ if __name__ == "__main__":
     chunks = chunk_pages(extract_pages(sys.argv[1]))
     results = search(sys.argv[2], chunks, build_index(chunks))
     print(judge(sys.argv[2], results))
+
+print("agent created")
